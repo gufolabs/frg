@@ -52,7 +52,7 @@ Learn how FRG helps you:
 - understand dependencies affecting your work;
 - provide evidence that your implementation satisfies the requirement.
 
-[Continue: Developer Guide](./roles/developer.md)
+[Continue: Developer Guide](developer.md)
 
 ### QA
 
@@ -77,7 +77,7 @@ Learn how FRG helps you:
 - assist implementation;
 - generate and evaluate evidence.
 
-[Continue: AI Agent Guide](./roles/ai-agent.md)
+[Continue: AI Agent Guide](ai-agent.md)
 
 ---
 
