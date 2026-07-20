@@ -9,7 +9,7 @@ repo_name: gufolabs/frg
 nav:
   - Home: index.md
   - Quickstart: quickstart/
-  # - FAQ: faq.md
+  - FAQ: faq.md
   # - Changelog: CHANGELOG.md
   - License: LICENSE.md
   # Users
